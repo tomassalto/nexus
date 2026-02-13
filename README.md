@@ -25,19 +25,19 @@ A modern, offline-first desktop API client built with Electron, React, and TypeS
 
 ## Screenshots
 
-> *Coming soon*
+> _Coming soon_
 
 ---
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Framework | [Electron](https://www.electronjs.org/) |
-| Frontend | [React 19](https://react.dev/) |
-| Language | [TypeScript 5](https://www.typescriptlang.org/) |
-| Styling | [Tailwind CSS 4](https://tailwindcss.com/) |
-| Bundler | [electron-vite](https://electron-vite.org/) |
+| Layer     | Technology                                      |
+| --------- | ----------------------------------------------- |
+| Framework | [Electron](https://www.electronjs.org/)         |
+| Frontend  | [React 19](https://react.dev/)                  |
+| Language  | [TypeScript 5](https://www.typescriptlang.org/) |
+| Styling   | [Tailwind CSS 4](https://tailwindcss.com/)      |
+| Bundler   | [electron-vite](https://electron-vite.org/)     |
 | Packaging | [electron-builder](https://www.electron.build/) |
 
 ---
@@ -53,7 +53,7 @@ A modern, offline-first desktop API client built with Electron, React, and TypeS
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/nexus.git
+git clone https://github.com/tomassalto/nexus.git
 cd nexus
 
 # Install dependencies
@@ -118,16 +118,16 @@ All data (projects, collections, history, environments) is persisted as JSON fil
 
 ## Scripts
 
-| Command | Description |
-|---|---|
-| `npm run dev` | Start in development mode with hot reload |
-| `npm run build` | Type-check and build for production |
-| `npm run build:win` | Build and package for Windows (.exe) |
-| `npm run build:mac` | Build and package for macOS (.dmg) |
+| Command               | Description                                          |
+| --------------------- | ---------------------------------------------------- |
+| `npm run dev`         | Start in development mode with hot reload            |
+| `npm run build`       | Type-check and build for production                  |
+| `npm run build:win`   | Build and package for Windows (.exe)                 |
+| `npm run build:mac`   | Build and package for macOS (.dmg)                   |
 | `npm run build:linux` | Build and package for Linux (.AppImage, .deb, .snap) |
-| `npm run lint` | Run ESLint |
-| `npm run format` | Format code with Prettier |
-| `npm run typecheck` | Run TypeScript type checking |
+| `npm run lint`        | Run ESLint                                           |
+| `npm run format`      | Format code with Prettier                            |
+| `npm run typecheck`   | Run TypeScript type checking                         |
 
 ---
 
